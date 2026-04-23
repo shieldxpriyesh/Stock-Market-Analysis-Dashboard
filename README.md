@@ -34,3 +34,4 @@ This project is an interactive web dashboard designed to analyze historical stoc
    ```
 3. A local server will start.
 4. Select stock tickers and a date range from the sidebar to begin generating insights!
+# Stock-Market-Analysis-Dashboard
